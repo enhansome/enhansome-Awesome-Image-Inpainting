@@ -194,10 +194,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-10-27T04:05:04Z",
-            "open_issues": 84,
+            "open_issues": 87,
             "owner": "sczhou",
             "repo": "ProPainter",
-            "stars": 7106,
+            "stars": 7104,
             "topics": [
               "object-removal",
               "video-completion",
@@ -300,7 +300,7 @@
             "open_issues": 132,
             "owner": "advimman",
             "repo": "lama",
-            "stars": 10419,
+            "stars": 10424,
             "topics": [
               "cnn",
               "colab",
@@ -1089,7 +1089,7 @@
             "open_issues": 108,
             "owner": "vt-vl-lab",
             "repo": "3d-photo-inpainting",
-            "stars": 7107,
+            "stars": 7106,
             "topics": [
               "3d-photo",
               "novel-view-synthesis"
@@ -1981,7 +1981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:47:23.679Z",
+    "last_updated": "2026-11-28T21:48:37.485Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of image inpainting and video inpainting papers and resources",
