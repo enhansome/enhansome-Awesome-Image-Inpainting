@@ -46,7 +46,7 @@
             "open_issues": 2,
             "owner": "srk1995",
             "repo": "RAD",
-            "stars": 34,
+            "stars": 35,
             "topics": []
           },
           "first_seen": "2026-08-28T23:35:16.468Z"
@@ -73,7 +73,7 @@
             "open_issues": 56,
             "owner": "TencentARC",
             "repo": "BrushNet",
-            "stars": 1754,
+            "stars": 1755,
             "topics": [
               "diffusion",
               "diffusion-models",
@@ -101,7 +101,7 @@
             "open_issues": 54,
             "owner": "open-mmlab",
             "repo": "PowerPaint",
-            "stars": 1122,
+            "stars": 1123,
             "topics": [
               "aigc",
               "generation",
@@ -197,7 +197,7 @@
             "open_issues": 87,
             "owner": "sczhou",
             "repo": "ProPainter",
-            "stars": 7108,
+            "stars": 7113,
             "topics": [
               "object-removal",
               "video-completion",
@@ -224,7 +224,7 @@
             "open_issues": 11,
             "owner": "Picsart-AI-Research",
             "repo": "MI-GAN",
-            "stars": 715,
+            "stars": 716,
             "topics": [
               "image-inpainting",
               "knowledge-distillation",
@@ -300,7 +300,7 @@
             "open_issues": 133,
             "owner": "advimman",
             "repo": "lama",
-            "stars": 10429,
+            "stars": 10431,
             "topics": [
               "cnn",
               "colab",
@@ -365,7 +365,7 @@
             "open_issues": 46,
             "owner": "MCG-NKU",
             "repo": "E2FGVI",
-            "stars": 1170,
+            "stars": 1171,
             "topics": [
               "cvpr2022",
               "inpainting",
@@ -392,7 +392,7 @@
             "open_issues": 85,
             "owner": "fenglinglwb",
             "repo": "MAT",
-            "stars": 986,
+            "stars": 988,
             "topics": []
           },
           "first_seen": "2026-08-28T23:35:16.468Z"
@@ -413,7 +413,7 @@
             "open_issues": 5,
             "owner": "DQiaole",
             "repo": "ZITS_inpainting",
-            "stars": 397,
+            "stars": 398,
             "topics": []
           },
           "first_seen": "2026-08-28T23:35:16.468Z"
@@ -1068,7 +1068,7 @@
             "open_issues": 70,
             "owner": "DmitryUlyanov",
             "repo": "deep-image-prior",
-            "stars": 8095,
+            "stars": 8094,
             "topics": []
           },
           "first_seen": "2026-08-28T23:35:16.468Z"
@@ -1340,7 +1340,7 @@
             "open_issues": 60,
             "owner": "nbei",
             "repo": "Deep-Flow-Guided-Video-Inpainting",
-            "stars": 2373,
+            "stars": 2372,
             "topics": []
           },
           "first_seen": "2026-08-28T23:35:16.468Z"
@@ -1981,7 +1981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:48:27.304Z",
+    "last_updated": "2026-12-02T12:31:59.768Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of image inpainting and video inpainting papers and resources",
